@@ -1,44 +1,27 @@
 # Abdalla Idris · `~/abdalla-kamfa`
- 
-**Full-stack developer — TypeScript · React · Next.js · Node.js — building AI agents.**
 
-I take products from idea to production alone: design, code, deploy, iterate.
-Built solo. Used daily.
+**Full-stack developer — TypeScript · React · Next.js · Node.js.**
 
-🟢 **Open to work — remote full-time & freelance** (UTC+8, async-friendly) · [Portfolio](https://abdalla-kamfa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdallaidris/) · [kamfa955@gmail.com](mailto:kamfa955@gmail.com)
+I build and ship web products for my own projects and paying clients. I also set up analytics and search tools to measure how people find and use them.
 
----
+**Open to remote full-time work and freelance** (UTC+8) · [Portfolio](https://abdalla-kamfa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdallaidris/) · [Email](mailto:kamfa955@gmail.com)
 
-## What I'm building
+## Selected work
 
-| Project | What it is | Status |
+| Project | Work | Summary |
 |---|---|---|
-| **[Focus Flow](https://focusflowstudy.com)** | Free all-in-one study app — Pomodoro, assignment tracker, spaced-repetition flashcards. React + Supabase PWA that keeps working offline after sign-in. Localized in English, French, and Arabic (RTL included). | 🟢 Live — nearly 1,000 users |
-| **KAMFA** | Agentic AI CLI for authorized pentesting. Every action the agent wants to take — shell command, HTTP request, browser step — stops at a permission gate for human approval. TypeScript / Node.js. | 🟡 Private beta — I run it daily |
-| **Saut** | System-wide voice-to-text dictation for the desktop, built in Rust. Hold a hotkey, speak, and clean text lands in whatever app has focus. Transcription runs on-device — works offline. | 🟢 Live|
+| **[Focus Flow](https://focusflowstudy.com)** | Personal product | Study PWA for Pomodoro, assignments, and flashcards. Nearly 1,000 registered users. |
+| **[Kedai Ku](https://kedaikuu.vercel.app/)** | Paid client work | Campus marketplace for AIU students to offer home-cooked food, restaurant runs, and grocery errands. Built solo. |
+| **[Saut](https://saut-lp.vercel.app)** | Open-source extension | Forked and personalized a Rust voice-dictation app. Added a visual listening state for push-to-talk and reworked the interface. |
 
-## How I work
+## Analytics & search
 
-- **End to end** — Focus Flow went from idea to production, solo: product, code, deploy, real users.
-- **Offline matters** — Focus Flow stays usable without a connection once signed in; Saut transcribes entirely on-device.
-- **Human-in-the-loop AI** — KAMFA's core design rule: the agent asks before it acts. Always.
+Set up Google Analytics 4, Google Tag Manager, Google Search Console, Microsoft Clarity, and Bing Webmaster Tools for Focus Flow. The Search Console report for Nov 5–Dec 2, 2026 showed 154 clicks from 5.42k impressions.
 
 ## Stack
 
-**Daily:** TypeScript · JavaScript · React · Next.js · Node.js · Supabase · Tailwind CSS
-**Web platform:** PWAs & Service Workers · offline support & sync · i18n & RTL · accessible UI
-**AI & agents:** LLM agents & tool calling · human-in-the-loop design · CLI tooling
-**Learning in public:** Rust · web security fundamentals
+TypeScript · JavaScript · React · Next.js · Node.js · Supabase · PostgreSQL · Tailwind CSS
 
-## Get in touch
+## Contact
 
-```text
-kamfa — permission request
-──────────────────────────────────────────────
-action    contact abdalla-kamfa
-context   hiring · freelance · interesting problems
-risk      low
-approve?  [Y/n] y — auto-approved. always.
-```
-
-📧 [kamfa955@gmail.com](mailto:kamfa955@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/abdallaidris/)
+[kamfa955@gmail.com](mailto:kamfa955@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdallaidris/) · [Resume](https://abdalla-kamfa.vercel.app/resume.pdf)
